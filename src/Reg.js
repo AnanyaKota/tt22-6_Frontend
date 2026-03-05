@@ -16,7 +16,7 @@ function Reg() {
   const submit = async () => {
     try {
       const res = await axios.post(
-        "https://tt22-6-backend.onrender.com/register",
+        "https://tt22-6-backend.onrender.com/reg",
         data
       );
 
